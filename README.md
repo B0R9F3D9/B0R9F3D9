@@ -18,6 +18,17 @@ Building high-throughput backend services in **Go**, low-latency systems in **Ru
 #### Weekly Coding Activity
 
 <!--START_SECTION:waka-->
+
+```txt
+Total Time: 49 hrs 15 mins
+
+Rust           35 hrs 44 mins        ████████████████▒░░░░░░░░   64.88 %
+Markdown       6 hrs 54 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.55 %
+Other          5 hrs 50 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   10.60 %
+TypeScript     2 hrs 51 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.18 %
+TOML           1 hr 19 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.42 %
+```
+
 <!--END_SECTION:waka-->
 
 ---
