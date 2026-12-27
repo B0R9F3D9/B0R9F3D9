@@ -20,13 +20,13 @@ Building high-throughput backend services in **Go**, low-latency systems in **Ru
 <!--START_SECTION:waka-->
 
 ```txt
-Total Time: 41 hrs 54 mins
+Total Time: 25 hrs 7 mins
 
-Rust           29 hrs 28 mins        ████████████████▓░░░░░░░░   66.03 %
-Markdown       6 hrs 22 mins         ███▓░░░░░░░░░░░░░░░░░░░░░   14.29 %
-Other          2 hrs 44 mins         █▓░░░░░░░░░░░░░░░░░░░░░░░   06.15 %
-TypeScript     1 hr 49 mins          █░░░░░░░░░░░░░░░░░░░░░░░░   04.09 %
-TOML           1 hr 15 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.83 %
+Rust           13 hrs 49 mins        ██████████▓░░░░░░░░░░░░░░   42.37 %
+Other          7 hrs 30 mins         █████▓░░░░░░░░░░░░░░░░░░░   23.01 %
+Markdown       4 hrs 49 mins         ███▓░░░░░░░░░░░░░░░░░░░░░   14.80 %
+TypeScript     1 hr 49 mins          █▒░░░░░░░░░░░░░░░░░░░░░░░   05.61 %
+JavaScript     1 hr 12 mins          █░░░░░░░░░░░░░░░░░░░░░░░░   03.69 %
 ```
 
 <!--END_SECTION:waka-->
